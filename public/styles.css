@@ -1,0 +1,34 @@
+:root {
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --accent:#5b8def;
+  --accent-2:#3b6fd6;
+  --danger:#e04b4b;
+  --muted:#6b7280;
+}
+
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+body{margin:0;background:linear-gradient(180deg,#eef6ff 0%,var(--bg) 100%);color:#0f172a;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;}
+
+.container{width:100%;max-width:980px}
+header{display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+header h1{margin:0; font-size:28px; color:var(--accent); text-shadow: 0 1px 0 rgba(0,0,0,0.03);}
+
+.card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 24px rgba(16,24,40,0.06);margin-bottom:16px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tab{padding:8px 12px;border-radius:10px;border:1px solid rgba(11,65,173,0.07);background:transparent;cursor:pointer;transition:all .18s ease}
+.tab.active{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;transform:translateY(-1px);box-shadow:0 8px 20px rgba(59,111,214,0.14)}
+.tab:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(59,111,214,0.08)}
+
+input, select{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid #e6eef7;margin-bottom:10px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;border:none;background:var(--accent);color:white;cursor:pointer;font-weight:600;transition:transform .12s ease, box-shadow .12s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(91,141,239,0.18)}
+.btn.danger{background:var(--danger)}
+.hidden{display:none}
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.profile-grid div{background:rgba(11,65,173,0.03);padding:8px;border-radius:8px;font-size:14px}
+
+.activity-input, .stats{margin-top:12px}
+.activity-list ul{list-style:none;padding:0;margin-top:8px}
+.activity-list li{padding:10px;border-radius:8px;border:1px dashed rgba(11,65,173,0.06);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+footer{text-align:center;margin-top:18px;color:var(--muted);font-size:13px}

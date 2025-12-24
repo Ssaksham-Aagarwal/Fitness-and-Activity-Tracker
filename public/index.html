@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fitness & Activity Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header><h1>Fitness Tracker</h1></header>
+
+    <section id="auth-section" class="card">
+      <div class="tabs">
+        <button id="show-login" class="tab active">Login</button>
+        <button id="show-register" class="tab">Register</button>
+      </div>
+      <div id="login-form">
+        <input id="login-email" placeholder="Email" />
+        <input id="login-password" type="password" placeholder="Password" />
+        <button id="btn-login" class="btn">Log In</button>
+      </div>
+
+      <div id="register-form" class="hidden">
+        <input id="reg-name" placeholder="Name" />
+        <input id="reg-email" placeholder="Email" />
+        <input id="reg-password" type="password" placeholder="Password" />
+        <input id="reg-age" type="number" placeholder="Age" />
+        <select id="reg-gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+        <input id="reg-height" type="number" placeholder="Height (cm)" />
+        <input id="reg-weight" type="number" placeholder="Weight (kg)" />
+        <button id="btn-register" class="btn">Register</button>
+      </div>
+    </section>
+
+    <section id="dashboard" class="card hidden">
+      <div class="profile">
+        <h2 id="user-name">Hello</h2>
+        <div class="profile-grid">
+          <div>Age: <span id="p-age">--</span></div>
+          <div>Gender: <span id="p-gender">--</span></div>
+          <div>Height: <span id="p-height">--</span> cm</div>
+          <div>Weight: <span id="p-weight">--</span> kg</div>
+          <div>BMI: <span id="p-bmi">--</span></div>
+          <div>BMR: <span id="p-bmr">--</span> kcal/day</div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="activity-input">
+        <h3>Record Activity</h3>
+        <input id="act-type" placeholder="e.g., running" />
+        <input id="act-duration" type="number" placeholder="Duration (minutes)" />
+        <input id="act-met" type="number" placeholder="MET (e.g., running ~9.8)" />
+        <button id="btn-record" class="btn">Add Activity</button>
+      </div>
+
+      <div class="stats">
+        <h3>Summary</h3>
+        <div>Total Activities: <span id="s-count">0</span></div>
+        <div>Total Calories Burned: <span id="s-total-cal">0</span></div>
+        <div>Last 7 Days Calories: <span id="s-7days-cal">0</span></div>
+      </div>
+
+      <div class="activity-list">
+        <h3>Recent Activities</h3>
+        <ul id="activities-ul"></ul>
+      </div>
+
+      <button id="btn-logout" class="btn danger">Logout</button>
+    </section>
+
+    <footer>Simple fitness tracker • Node.js + MongoDB • Hover to see buttons glow</footer>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
